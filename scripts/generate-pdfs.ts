@@ -92,7 +92,7 @@ async function main(): Promise<void> {
         waitUntil: "networkidle",
       });
       await page.evaluate(() => {
-        document.documentElement.setAttribute("data-theme", "light");
+        document.documentElement.setAttribute("data-theme", "dark");
       });
       // Give web fonts a beat after theme swap
       await new Promise((r) => setTimeout(r, 250));
