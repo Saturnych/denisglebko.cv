@@ -487,9 +487,10 @@ li + li {
   opacity: 0.45;
 }
 
+/* Start above 0 so Lighthouse/Chrome can still detect LCP (opacity:0 hides paint). */
 @keyframes rise {
   from {
-    opacity: 0;
+    opacity: 0.001;
     transform: translateY(10px);
   }
   to {
