@@ -1,0 +1,60 @@
+---
+import type { Locale } from "../content/cv";
+
+interface Props {
+  locale: Locale;
+  labels: {
+    themeLight: string;
+    themeDark: string;
+    switchLang: string;
+  };
+}
+
+const { locale, labels } = Astro.props;
+---
+
+<div class="controls" role="group" aria-label={labels.switchLang}>
+  <a class="chip" href="/" aria-current={locale === "en" ? "true" : undefined}>EN</a>
+  <a class="chip" href="/ru" aria-current={locale === "ru" ? "true" : undefined}>RU</a>
+  <button
+    type="button"
+    class="chip"
+    data-theme-toggle
+    data-label-light={labels.themeLight}
+    data-label-dark={labels.themeDark}
+  >
+    {labels.themeLight}
+  </button>
+</div>
+
+<script>
+  const root = document.documentElement;
+  const btn = document.querySelector("[data-theme-toggle]");
+
+  function current(): "light" | "dark" {
+    return root.getAttribute("data-theme") === "light" ? "light" : "dark";
+  }
+
+  function sync() {
+    if (!(btn instanceof HTMLButtonElement)) return;
+    const light = btn.dataset.labelLight || "Light";
+    const dark = btn.dataset.labelDark || "Dark";
+    btn.textContent = current() === "dark" ? light : dark;
+    btn.setAttribute("aria-pressed", current() === "light" ? "true" : "false");
+  }
+
+  function setTheme(theme: "light" | "dark") {
+    root.setAttribute("data-theme", theme);
+    try {
+      localStorage.setItem("theme", theme);
+    } catch {
+      /* ignore */
+    }
+    sync();
+  }
+
+  sync();
+  btn?.addEventListener("click", () => {
+    setTheme(current() === "dark" ? "light" : "dark");
+  });
+</script>
