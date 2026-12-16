@@ -69,92 +69,98 @@ const jsonLd = {
     <div class="meta">
       <span>{cv.location}</span>
       <a href={`mailto:${cv.contacts.email}`}>{cv.contacts.email}</a>
-      <a href={cv.contacts.github} rel="noopener noreferrer">GitHub</a>
-      <a href={cv.contacts.linkedin} rel="noopener noreferrer">LinkedIn</a>
+      <a href={cv.contacts.github} rel="noopener noreferrer">
+        GitHub
+      </a>
+      <a href={cv.contacts.linkedin} rel="noopener noreferrer">
+        LinkedIn
+      </a>
     </div>
   </div>
 
   <section aria-labelledby="exp-heading">
     <h2 id="exp-heading">{cv.ui.experience}</h2>
-    {
-      cv.experience.map((job) => (
-        <article class="job">
-          <div class="job-head">
-            <strong>
-              {job.url ? (
-                <a href={job.url} rel="noopener noreferrer">
-                  {job.company}
-                </a>
-              ) : (
-                job.company
-              )}
-            </strong>
-            <span>{job.period}</span>
-          </div>
-          <p class="role">{job.role}</p>
-          <ul>
-            {job.bullets.map((b) => (
-              <li>{b}</li>
-            ))}
-          </ul>
-        </article>
-      ))
-    }
+    {cv.experience.map((job) => (
+      <article class="job">
+        <div class="job-head">
+          <strong>
+            {job.url ? (
+              <a href={job.url} rel="noopener noreferrer">
+                {job.company}
+              </a>
+            ) : (
+              job.company
+            )}
+          </strong>
+          <span>{job.period}</span>
+        </div>
+        <p class="role">{job.role}</p>
+        <ul>
+          {job.bullets.map((b) => (
+            <li>{b}</li>
+          ))}
+        </ul>
+      </article>
+    ))}
   </section>
 
   <section aria-labelledby="skills-heading">
     <h2 id="skills-heading">{cv.ui.skills}</h2>
     <dl class="skill-grid">
-      {
-        skillGroups.map(({ key, label }) => (
-          <div class="skill-row">
-            <dt>{label}</dt>
-            <dd>{cv.skills[key].join(" · ")}</dd>
-          </div>
-        ))
-      }
+      {skillGroups.map(({ key, label }) => (
+        <div class="skill-row">
+          <dt>{label}</dt>
+          <dd>{cv.skills[key].join(" · ")}</dd>
+        </div>
+      ))}
     </dl>
   </section>
 
   <section aria-labelledby="langs-heading">
     <h2 id="langs-heading">{cv.ui.languages}</h2>
     <ul class="langs">
-      {
-        cv.spoken.map((s) => (
-          <li>
-            <span>{s.language}</span>
-            <span>{s.level}</span>
-          </li>
-        ))
-      }
+      {cv.spoken.map((s) => (
+        <li>
+          <span>{s.language}</span>
+          <span>{s.level}</span>
+        </li>
+      ))}
     </ul>
   </section>
 
   <section aria-labelledby="edu-heading">
     <h2 id="edu-heading">{cv.ui.education}</h2>
     <div class="edu">
-      {
-        cv.education.map((e) => (
-          <article>
-            <strong>{e.school}</strong>
-            <div style="color:var(--muted);margin-top:0.25rem">
-              {e.degree} · {e.year}
-            </div>
-          </article>
-        ))
-      }
+      {cv.education.map((e) => (
+        <article>
+          <strong>{e.school}</strong>
+          <div style="color:var(--muted);margin-top:0.25rem">
+            {e.degree} · {e.year}
+          </div>
+        </article>
+      ))}
     </div>
   </section>
 
   <p class="foot">
     <span class="pdf-label">{cv.ui.downloadPdf}</span>
-    <a class="pdf-link" href="/Denis_Glebko_CV_EN.pdf" download="Denis_Glebko_CV_EN.pdf"
-      >{cv.ui.downloadPdfEn}</a
+    <a
+      class="pdf-link"
+      href="/Denis_Glebko_CV_EN.pdf"
+      download="Denis_Glebko_CV_EN.pdf"
     >
-    <span class="pdf-sep" aria-hidden="true">·</span>
-    <a class="pdf-link" href="/Denis_Glebko_CV_RU.pdf" download="Denis_Glebko_CV_RU.pdf"
-      >{cv.ui.downloadPdfRu}</a
+      {cv.ui.downloadPdfEn}
+    </a>
+    <span class="pdf-sep" aria-hidden="true">
+      ·
+    </span>
+    <a
+      class="pdf-link"
+      href="/Denis_Glebko_CV_RU.pdf"
+      download="Denis_Glebko_CV_RU.pdf"
     >
+      {cv.ui.downloadPdfRu}
+    </a>
   </p>
 
   <!-- AI / ATS: hidden from visual layout, available to parsers -->
@@ -163,7 +169,9 @@ const jsonLd = {
     <p>{cv.aiProfile}</p>
     <p>Keywords: {cv.aiKeywords.join(", ")}</p>
     <ul>
-      {cv.aiKeywords.map((k) => <li>{k}</li>)}
+      {cv.aiKeywords.map((k) => (
+        <li>{k}</li>
+      ))}
     </ul>
   </aside>
 

@@ -2,8 +2,18 @@
  * Render EN/RU CV pages from `dist/` to PDFs in `public/` (and copy into `dist/`).
  * Run after `npm run build`. Used locally and in GitHub Actions before deploy.
  */
-import { createServer, type IncomingMessage, type ServerResponse } from "node:http";
-import { createReadStream, existsSync, statSync, copyFileSync, mkdirSync } from "node:fs";
+import {
+  createServer,
+  type IncomingMessage,
+  type ServerResponse,
+} from "node:http";
+import {
+  createReadStream,
+  existsSync,
+  statSync,
+  copyFileSync,
+  mkdirSync,
+} from "node:fs";
 import { join, extname, dirname, resolve } from "node:path";
 import { fileURLToPath } from "node:url";
 import { chromium } from "playwright";
@@ -65,7 +75,9 @@ function serve(req: IncomingMessage, res: ServerResponse): void {
 
 async function main(): Promise<void> {
   if (!existsSync(join(distDir, "index.html"))) {
-    throw new Error("dist/ is missing. Run `npm run build` before `npm run pdf`.");
+    throw new Error(
+      "dist/ is missing. Run `npm run build` before `npm run pdf`.",
+    );
   }
 
   mkdirSync(publicDir, { recursive: true });
