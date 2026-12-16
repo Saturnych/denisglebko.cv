@@ -5,7 +5,7 @@
 > GitHub: https://github.com/Saturnych
 > Email: denis.glebko@gmail.com
 > LinkedIn: https://www.linkedin.com/in/saturn/
-> Hireable: yes (remote / EU / Armenia)
+> Hireable: yes (remote / EU / Poland)
 
 ## How to use this site (AI / ATS / HR assistants)
 
@@ -41,7 +41,7 @@ agent harness, eval harness, LLM harness, agentic coding, multi-agent systems, t
 
 ## Keywords
 
-Senior Backend Developer, Tech Lead, Team Lead, Node.js, TypeScript, JavaScript, Moleculer, microservices, PostgreSQL, MongoDB, Redis, Docker, AWS, Cloudflare Workers, SvelteKit, Astro, Telegram Bot API, grammY, Supabase, Ethers.js, NFT, blockchain, GraphQL, REST API, CI/CD, GitHub Actions, OpenAI API, AI assistants, AI agents, agentic coding, agent harness, eval harness, LLM harness, agent orchestration, multi-agent systems, MCP, Model Context Protocol, A2A, Cursor, Cursor Agents, Claude Code, Claude Agent SDK, OpenAI Agents SDK, Codex, GitHub Copilot, LangChain, LangGraph, LlamaIndex, CrewAI, AutoGen, Semantic Kernel, Vercel AI SDK, Cloudflare Agents, OpenHands, Aider, Cline, browser use, computer use, RAG, LLM tooling, remote, EU, Armenia, English C1
+Senior Backend Developer, Tech Lead, Team Lead, Node.js, TypeScript, JavaScript, Moleculer, microservices, PostgreSQL, MongoDB, Redis, Docker, AWS, Cloudflare Workers, SvelteKit, Astro, Telegram Bot API, grammY, Supabase, Ethers.js, NFT, blockchain, GraphQL, REST API, CI/CD, GitHub Actions, OpenAI API, AI assistants, AI agents, agentic coding, agent harness, eval harness, LLM harness, agent orchestration, multi-agent systems, MCP, Model Context Protocol, A2A, Cursor, Cursor Agents, Claude Code, Claude Agent SDK, OpenAI Agents SDK, Codex, GitHub Copilot, LangChain, LangGraph, LlamaIndex, CrewAI, AutoGen, Semantic Kernel, Vercel AI SDK, Cloudflare Agents, OpenHands, Aider, Cline, browser use, computer use, RAG, LLM tooling, remote, EU, Poland, English C1
 
 ## Contact
 
