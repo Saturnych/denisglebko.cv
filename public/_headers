@@ -4,6 +4,11 @@
 /robots.txt
   Content-Type: text/plain; charset=utf-8
 
+/*.pdf
+  Content-Type: application/pdf
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+
 /*
   X-Content-Type-Options: nosniff
   Referrer-Policy: strict-origin-when-cross-origin

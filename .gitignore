@@ -22,3 +22,7 @@ npm-debug.log*
 
 # wrangler local state
 .wrangler/
+
+# Generated CV PDFs (produced by `npm run pdf` / GitHub Actions)
+public/Denis_Glebko_CV_EN.pdf
+public/Denis_Glebko_CV_RU.pdf

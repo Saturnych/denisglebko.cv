@@ -41,7 +41,9 @@ export type Cv = {
     themeLight: string;
     themeDark: string;
     switchLang: string;
-    downloadHint: string;
+    downloadPdf: string;
+    downloadPdfEn: string;
+    downloadPdfRu: string;
   };
   /** Structured keywords for ATS / AI HR agents (not shown visually) */
   aiKeywords: string[];
@@ -222,7 +224,9 @@ export const cvByLocale: Record<Locale, Cv> = {
       themeLight: "Light",
       themeDark: "Dark",
       switchLang: "Language",
-      downloadHint: "Prefer a printable PDF? Ask — happy to share.",
+      downloadPdf: "Download PDF",
+      downloadPdfEn: "PDF · EN",
+      downloadPdfRu: "PDF · RU",
     },
     aiKeywords: [
       "Senior Backend Developer",
@@ -434,7 +438,9 @@ export const cvByLocale: Record<Locale, Cv> = {
       themeLight: "Светлая",
       themeDark: "Тёмная",
       switchLang: "Язык",
-      downloadHint: "Нужен PDF? Напишите — пришлю.",
+      downloadPdf: "Скачать PDF",
+      downloadPdfEn: "PDF · EN",
+      downloadPdfRu: "PDF · RU",
     },
     aiKeywords: [
       "Senior Backend Developer",
