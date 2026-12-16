@@ -140,7 +140,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       },
       {
         company: "Web-EXPRESS IDC",
-        url: "http://web-ex.biz",
+        url: "https://web-ex.ru/",
         role: "Web Developer · Project Manager",
         period: "07/2004 — 12/2019",
         bullets: [
@@ -355,7 +355,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       },
       {
         company: "Web-EXPRESS IDC",
-        url: "http://web-ex.biz",
+        url: "https://web-ex.ru/",
         role: "Web-разработчик · менеджер проектов",
         period: "07/2004 — 12/2019",
         bullets: [
