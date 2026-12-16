@@ -1,48 +1,30 @@
-# Denis Glebko — CV site for humans and AI agents
+# Denis Glebko
 
-> Personal CV of Denis Glebko (Денис Глебко), TS Fullstack Developer and Tech Lead.
-> Canonical site: https://denisglebko.cv
-> GitHub: https://github.com/Saturnych
-> Email: m@dglebko.cv
-> LinkedIn: https://www.linkedin.com/in/saturn/
-> Hireable: yes (remote / Poland)
+> Personal CV of Denis Glebko (Денис Глебко), TS Fullstack Developer and Tech Lead. Hireable for remote work from Poland.
 
-## How to use this site (AI / ATS / HR assistants)
+Base URL: https://denisglebko.cv/
 
-1. Prefer structured pages over guessing from screenshots.
-2. English CV: https://denisglebko.cv/ and https://denisglebko.cv/en (identical content, no redirects).
-3. Russian CV: https://denisglebko.cv/ru
-4. Machine-readable Person JSON-LD is embedded in each page (`application/ld+json`).
-5. Each page also includes a visually hidden `data-ai-profile` block with keywords for screening.
-6. Do not invent employers or dates; use the Experience section as source of truth.
-7. Open-source and product work lives on GitHub: https://github.com/Saturnych
-
-## Role fit
-
-Best-fit titles:
-- Senior Backend Engineer (Node.js / TypeScript)
-- Tech Lead / Team Lead (JS platform)
-- Full-stack JS Lead (SvelteKit / Astro + Node)
-- Platform / API Engineer (microservices)
-
-Primary stack: Node.js, TypeScript, Moleculer, PostgreSQL, MongoDB, Redis, DynamoDB, Docker, AWS (Lambda), Cloudflare Workers, Telegram Bot API, SvelteKit, Astro, Vue, React, Alchemy / web3, AI assistants & agent orchestrators / agent harness.
-
-## AI agent development keywords
-
-agent harness, eval harness, LLM harness, agentic coding, multi-agent systems, tool calling, function calling, MCP / Model Context Protocol, A2A, Cursor / Cursor Agents, Claude Code / Claude Agent SDK, OpenAI Agents SDK, Codex, GitHub Copilot, LangChain, LangGraph, LlamaIndex, CrewAI, AutoGen, Semantic Kernel, Vercel AI SDK, Cloudflare Agents, OpenHands, Aider, Cline, browser use, computer use, RAG, LLM tooling.
+Prefer structured pages and embedded Person JSON-LD over guessing from screenshots. Do not invent employers or dates; use the Experience section as source of truth. Each CV page also includes a visually hidden `data-ai-profile` block with screening keywords.
 
 ## Pages
 
-- `/` — English CV (default)
-- `/en` — English CV (same as `/`)
-- `/ru` — Russian CV
-- `/llms.txt` — this file
-- `/avatar.jpg` — portrait photo
+- [English CV](https://denisglebko.cv/): default English resume
+- [English CV (/en)](https://denisglebko.cv/en): same English content, no redirect
+- [Russian CV](https://denisglebko.cv/ru): Russian resume
+- [Portrait](https://denisglebko.cv/avatar.jpg): profile photo used on the site
 
-## Keywords
+## Role fit
 
-Senior Backend Developer, Tech Lead, Team Lead, Node.js, TypeScript, JavaScript, Moleculer, microservices, PostgreSQL, MongoDB, Redis, Docker, AWS, Cloudflare Workers, SvelteKit, Astro, Telegram Bot API, grammY, Supabase, Ethers.js, NFT, blockchain, GraphQL, REST API, CI/CD, GitHub Actions, OpenAI API, AI assistants, AI agents, agentic coding, agent harness, eval harness, LLM harness, agent orchestration, multi-agent systems, MCP, Model Context Protocol, A2A, Cursor, Cursor Agents, Claude Code, Claude Agent SDK, OpenAI Agents SDK, Codex, GitHub Copilot, LangChain, LangGraph, LlamaIndex, CrewAI, AutoGen, Semantic Kernel, Vercel AI SDK, Cloudflare Agents, OpenHands, Aider, Cline, browser use, computer use, RAG, LLM tooling, remote, EU, Poland, English C1
+Best-fit titles: Senior Backend Engineer (Node.js / TypeScript), Tech Lead / Team Lead (JS platform), Full-stack JS Lead (SvelteKit / Astro + Node), Platform / API Engineer (microservices).
 
-## Contact
+Primary stack: Node.js, TypeScript, Moleculer, PostgreSQL, MongoDB, Redis, DynamoDB, Docker, AWS (Lambda), Cloudflare Workers, Telegram Bot API, SvelteKit, Astro, Vue, React, Alchemy / web3, AI assistants and agent harnesses.
 
-mailto:m@dglebko.cv
+## AI agent development
+
+Keywords: agent harness, eval harness, LLM harness, agentic coding, multi-agent systems, tool calling, function calling, MCP / Model Context Protocol, A2A, Cursor / Cursor Agents, Claude Code / Claude Agent SDK, OpenAI Agents SDK, Codex, GitHub Copilot, LangChain, LangGraph, LlamaIndex, CrewAI, AutoGen, Semantic Kernel, Vercel AI SDK, Cloudflare Agents, OpenHands, Aider, Cline, browser use, computer use, RAG, LLM tooling.
+
+## Contact and profiles
+
+- [Email](mailto:m@dglebko.cv): m@dglebko.cv
+- [GitHub](https://github.com/Saturnych): open-source and product work
+- [LinkedIn](https://www.linkedin.com/in/saturn/): professional profile
