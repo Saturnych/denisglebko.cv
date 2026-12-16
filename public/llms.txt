@@ -1,6 +1,6 @@
 # Denis Glebko — CV site for humans and AI agents
 
-> Personal CV of Denis Glebko (Денис Глебко), TS Backend Developer and Tech Lead.
+> Personal CV of Denis Glebko (Денис Глебко), TS Fullstack Developer and Tech Lead.
 > Canonical site: https://denisglebko.cv
 > GitHub: https://github.com/Saturnych
 > Email: m@dglebko.cv
