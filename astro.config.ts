@@ -6,5 +6,7 @@ export default defineConfig({
   trailingSlash: "never",
   build: {
     format: "directory",
+    // Site CSS is tiny (~9KB); inline it so it is not a render-blocking request.
+    inlineStylesheets: "always",
   },
 });
