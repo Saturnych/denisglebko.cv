@@ -192,6 +192,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       other: [
         "Telegram Bot API",
         "OpenAI API",
+        "AI assistants & orchestrators",
         "Ethers.js / NFT",
         "Alchemy",
         "Playwright / Puppeteer",
@@ -263,6 +264,10 @@ export const cvByLocale: Record<Locale, Cv> = {
       "CI/CD",
       "GitHub Actions",
       "OpenAI API",
+      "AI assistants",
+      "AI agents",
+      "agent orchestration",
+      "LLM tooling",
       "remote",
       "EU",
       "Armenia",
@@ -272,7 +277,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       "HR screening",
     ],
     aiProfile:
-      "Denis Glebko is a hireable TS Backend Developer, Fullstack engineer, and Tech Lead. Primary stack: Node.js, TypeScript, Moleculer microservices, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (incl. Lambda) and Cloudflare Workers. Strong secondary skills in Astro/Vue/React/SvelteKit, Telegram bots, and blockchain/web3 APIs (Alchemy, Ethers.js). Experience includes fullstack web3 at Web3Eco, tech leadership (Top Tier Authentics, PeredelanoConf), senior backend roles (Better Games, Famiry, HQSoftware), and department management (IT-minsk.by). Ideal for roles: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
+      "Denis Glebko is a hireable TS Backend Developer, Fullstack engineer, and Tech Lead. Primary stack: Node.js, TypeScript, Moleculer microservices, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (incl. Lambda) and Cloudflare Workers. Strong secondary skills in Astro/Vue/React/SvelteKit, Telegram bots, blockchain/web3 APIs (Alchemy, Ethers.js), and working with AI assistants and agent orchestrators. Experience includes fullstack web3 at Web3Eco, tech leadership (Top Tier Authentics, PeredelanoConf), senior backend roles (Better Games, Famiry, HQSoftware), and department management (IT-minsk.by). Ideal for roles: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
   },
   ru: {
     name: "Денис Глебко",
@@ -407,6 +412,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       other: [
         "Telegram Bot API",
         "OpenAI API",
+        "ИИ-ассистенты и оркестраторы",
         "Ethers.js / NFT",
         "Alchemy",
         "Playwright / Puppeteer",
@@ -477,6 +483,10 @@ export const cvByLocale: Record<Locale, Cv> = {
       "CI/CD",
       "GitHub Actions",
       "OpenAI API",
+      "ИИ-ассистенты",
+      "AI agents",
+      "оркестраторы агентов",
+      "LLM tooling",
       "remote",
       "EU",
       "Армения",
@@ -486,6 +496,6 @@ export const cvByLocale: Record<Locale, Cv> = {
       "HR screening",
     ],
     aiProfile:
-      "Денис Глебко — TS Backend Developer, Fullstack и Tech Lead, открыт к найму. Основной стек: Node.js, TypeScript, Moleculer, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (в т.ч. Lambda) и Cloudflare Workers. Сильные навыки Astro/Vue/React/SvelteKit, Telegram-боты, blockchain/web3 API (Alchemy, Ethers.js). Опыт: fullstack web3 в Web3Eco, техлид (Top Tier Authentics, PeredelanoConf), senior backend (Better Games, Famiry, HQSoftware), руководство отделом (IT-minsk.by). Целевые роли: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
+      "Денис Глебко — TS Backend Developer, Fullstack и Tech Lead, открыт к найму. Основной стек: Node.js, TypeScript, Moleculer, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (в т.ч. Lambda) и Cloudflare Workers. Сильные навыки Astro/Vue/React/SvelteKit, Telegram-боты, blockchain/web3 API (Alchemy, Ethers.js), работа с ИИ-ассистентами и оркестраторами агентов. Опыт: fullstack web3 в Web3Eco, техлид (Top Tier Authentics, PeredelanoConf), senior backend (Better Games, Famiry, HQSoftware), руководство отделом (IT-minsk.by). Целевые роли: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
   },
 };
