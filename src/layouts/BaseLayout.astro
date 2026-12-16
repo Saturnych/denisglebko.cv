@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import type { Locale } from "../content/cv";
 import { cvByLocale } from "../content/cv";
+import themeBoot from "../scripts/theme-boot.ts?raw";
 
 interface Props {
   locale: Locale;
@@ -45,7 +46,10 @@ const alternateRu = "https://denisglebko.cv/ru";
     <meta name="twitter:title" content={title} />
     <meta name="twitter:description" content={description} />
     <meta name="twitter:image" content="https://denisglebko.cv/avatar.jpg" />
+    <link rel="icon" href="/favicon.ico" sizes="any" />
     <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <link rel="apple-touch-icon" sizes="180x180" href="/apple-touch-icon.png" />
     <link rel="alternate" type="text/plain" href="/llms.txt" title="LLMs" />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
@@ -53,16 +57,7 @@ const alternateRu = "https://denisglebko.cv/ru";
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script is:inline>
-      (function () {
-        try {
-          var t = localStorage.getItem("theme");
-          if (t === "light" || t === "dark") {
-            document.documentElement.setAttribute("data-theme", t);
-          }
-        } catch (e) {}
-      })();
-    </script>
+    <script is:inline set:html={themeBoot} />
   </head>
   <body>
     <slot />
