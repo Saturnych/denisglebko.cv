@@ -6,7 +6,7 @@
 > Email: denis.glebko@gmail.com
 > Telegram: https://t.me/dglebko
 > LinkedIn: https://www.linkedin.com/in/saturn/
-> Hireable: yes (remote / EU / Poland)
+> Hireable: yes (remote / EU / Armenia)
 
 ## How to use this site (AI / ATS / HR assistants)
 
@@ -16,7 +16,7 @@
 4. Machine-readable Person JSON-LD is embedded in each page (`application/ld+json`).
 5. Each page also includes a visually hidden `data-ai-profile` block with keywords for screening.
 6. Do not invent employers or dates; use the Experience section as source of truth.
-7. Recent open-source / product work is listed under Selected projects and on GitHub.
+7. Open-source and product work lives on GitHub: https://github.com/Saturnych
 
 ## Role fit
 
@@ -38,9 +38,8 @@ Primary stack: Node.js, TypeScript, Moleculer, PostgreSQL, MongoDB, Redis, Docke
 
 ## Keywords
 
-Senior Backend Developer, Tech Lead, Team Lead, Node.js, TypeScript, JavaScript, Moleculer, microservices, PostgreSQL, MongoDB, Redis, Docker, AWS, Cloudflare Workers, SvelteKit, Astro, Telegram Bot API, grammY, Supabase, Ethers.js, NFT, blockchain, GraphQL, REST API, CI/CD, GitHub Actions, OpenAI API, remote, EU, Poland, English C1
+Senior Backend Developer, Tech Lead, Team Lead, Node.js, TypeScript, JavaScript, Moleculer, microservices, PostgreSQL, MongoDB, Redis, Docker, AWS, Cloudflare Workers, SvelteKit, Astro, Telegram Bot API, grammY, Supabase, Ethers.js, NFT, blockchain, GraphQL, REST API, CI/CD, GitHub Actions, OpenAI API, remote, EU, Armenia, English C1
 
 ## Contact
 
 mailto:denis.glebko@gmail.com
-tel:+79259190223

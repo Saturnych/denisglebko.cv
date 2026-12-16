@@ -10,12 +10,6 @@ export type Experience = {
   bullets: string[];
 };
 
-export type Project = {
-  name: string;
-  url: string;
-  description: string;
-  stack: string[];
-};
 
 export type Cv = {
   name: string;
@@ -27,11 +21,9 @@ export type Cv = {
     telegram: string;
     github: string;
     linkedin: string;
-    phone: string;
     website: string;
   };
   experience: Experience[];
-  projects: Project[];
   skills: {
     languages: string[];
     backend: string[];
@@ -44,7 +36,6 @@ export type Cv = {
   education: { school: string; degree: string; year: string }[];
   ui: {
     experience: string;
-    projects: string;
     skills: string;
     education: string;
     languages: string;
@@ -63,117 +54,9 @@ const contacts = {
   telegram: "https://t.me/dglebko",
   github: "https://github.com/Saturnych",
   linkedin: "https://www.linkedin.com/in/saturn/",
-  phone: "+79259190223",
   website: "https://denisglebko.cv",
 };
 
-const projectsEn: Project[] = [
-  {
-    name: "BurnLink",
-    url: "https://github.com/Saturnych/burnlink",
-    description:
-      "Secure one-time secret and link sharing — self-destructing payloads for sensitive handoffs.",
-    stack: ["TypeScript", "SvelteKit", "Cloudflare"],
-  },
-  {
-    name: "ohmybeer.ru",
-    url: "https://github.com/Saturnych/ohmybeer.ru",
-    description: "Production Astro site for a beer brand / community presence.",
-    stack: ["Astro", "TypeScript"],
-  },
-  {
-    name: "kurjerzy",
-    url: "https://github.com/Saturnych/kurjerzy",
-    description: "Courier tracking product surface (kurjerzy.pl) with typed web stack.",
-    stack: ["TypeScript"],
-  },
-  {
-    name: "OPFS Video Cut",
-    url: "https://github.com/Saturnych/opfs-video-cut",
-    description:
-      "Browser NLE prototype: cut short clips from multi‑GB video via Origin Private File System without full rewrites.",
-    stack: ["TypeScript", "OPFS", "Web APIs"],
-  },
-  {
-    name: "Seedmonic",
-    url: "https://github.com/Saturnych/seedmonic",
-    description: "BIP39 wordlist search and mnemonic tooling.",
-    stack: ["Svelte", "BIP39"],
-  },
-  {
-    name: "AI Website Cloner",
-    url: "https://github.com/Saturnych/ai-website-cloner",
-    description: "AI-assisted site cloning / reconstruction tooling.",
-    stack: ["TypeScript", "AI"],
-  },
-  {
-    name: "Cloudflare Workers kit",
-    url: "https://github.com/Saturnych/cf-workers",
-    description: "Reusable Cloudflare Workers patterns and edge utilities.",
-    stack: ["TypeScript", "Workers"],
-  },
-  {
-    name: "Telegram / RSS bots",
-    url: "https://github.com/Saturnych/supanews",
-    description:
-      "grammY Telegram bots and RSS parsing pipelines (news, automation, ops).",
-    stack: ["TypeScript", "grammY", "Telegram API"],
-  },
-];
-
-const projectsRu: Project[] = [
-  {
-    name: "BurnLink",
-    url: "https://github.com/Saturnych/burnlink",
-    description:
-      "Безопасный обмен секретами и ссылками с одноразовым доступом и самоуничтожением.",
-    stack: ["TypeScript", "SvelteKit", "Cloudflare"],
-  },
-  {
-    name: "ohmybeer.ru",
-    url: "https://github.com/Saturnych/ohmybeer.ru",
-    description: "Продакшен-сайт на Astro для пивного бренда / сообщества.",
-    stack: ["Astro", "TypeScript"],
-  },
-  {
-    name: "kurjerzy",
-    url: "https://github.com/Saturnych/kurjerzy",
-    description: "Продукт трекинга курьеров (kurjerzy.pl) на типизированном веб-стеке.",
-    stack: ["TypeScript"],
-  },
-  {
-    name: "OPFS Video Cut",
-    url: "https://github.com/Saturnych/opfs-video-cut",
-    description:
-      "Прототип браузерного NLE: нарезка клипов из многогигабайтных видео через OPFS без полной перезаписи.",
-    stack: ["TypeScript", "OPFS", "Web APIs"],
-  },
-  {
-    name: "Seedmonic",
-    url: "https://github.com/Saturnych/seedmonic",
-    description: "Поиск по BIP39 wordlist и утилиты для мнемоник.",
-    stack: ["Svelte", "BIP39"],
-  },
-  {
-    name: "AI Website Cloner",
-    url: "https://github.com/Saturnych/ai-website-cloner",
-    description: "Инструменты AI-assisted клонирования / реконструкции сайтов.",
-    stack: ["TypeScript", "AI"],
-  },
-  {
-    name: "Cloudflare Workers kit",
-    url: "https://github.com/Saturnych/cf-workers",
-    description: "Паттерны и утилиты для Cloudflare Workers на edge.",
-    stack: ["TypeScript", "Workers"],
-  },
-  {
-    name: "Telegram / RSS bots",
-    url: "https://github.com/Saturnych/supanews",
-    description:
-      "Telegram-боты на grammY и пайплайны парсинга RSS (новости, автоматизация).",
-    stack: ["TypeScript", "grammY", "Telegram API"],
-  },
-];
 
 export const cvByLocale: Record<Locale, Cv> = {
   en: {
@@ -181,7 +64,7 @@ export const cvByLocale: Record<Locale, Cv> = {
     title: "Senior JS/TS Backend Developer · Tech Lead",
     summary:
       "Senior JavaScript/TypeScript engineer and tech lead with 20+ years building web systems. Deep backend focus (Node.js, Moleculer, microservices), strong product delivery across Telegram bots, SvelteKit/Astro frontends, blockchain/NFT APIs, and Cloudflare edge. Led teams of 3–20+, owned architecture, CI/CD, and customer-facing delivery in English.",
-    location: "Poland · open to remote / EU",
+    location: "Armenia · open to remote / EU",
     contacts,
     experience: [
       {
@@ -256,7 +139,6 @@ export const cvByLocale: Record<Locale, Cv> = {
         ],
       },
     ],
-    projects: projectsEn,
     skills: {
       languages: ["JavaScript", "TypeScript", "SQL", "PHP (legacy)"],
       backend: [
@@ -317,7 +199,6 @@ export const cvByLocale: Record<Locale, Cv> = {
     ],
     ui: {
       experience: "Experience",
-      projects: "Selected projects",
       skills: "Skills",
       education: "Education",
       languages: "Languages",
@@ -356,7 +237,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       "OpenAI API",
       "remote",
       "EU",
-      "Poland",
+      "Armenia",
       "English C1",
       "hiring",
       "ATS",
@@ -370,7 +251,7 @@ export const cvByLocale: Record<Locale, Cv> = {
     title: "Senior JS/TS Backend Developer · Tech Lead",
     summary:
       "Senior JavaScript/TypeScript разработчик и техлид с 20+ годами опыта в веб-системах. Сильный backend (Node.js, Moleculer, микросервисы), продуктовая поставка Telegram-ботов, SvelteKit/Astro, blockchain/NFT API и Cloudflare edge. Руководил командами 3–20+, отвечал за архитектуру, CI/CD и работу с англоязычными заказчиками.",
-    location: "Польша · remote / EU",
+    location: "Армения · remote / EU",
     contacts,
     experience: [
       {
@@ -445,7 +326,6 @@ export const cvByLocale: Record<Locale, Cv> = {
         ],
       },
     ],
-    projects: projectsRu,
     skills: {
       languages: ["JavaScript", "TypeScript", "SQL", "PHP (legacy)"],
       backend: [
@@ -505,7 +385,6 @@ export const cvByLocale: Record<Locale, Cv> = {
     ],
     ui: {
       experience: "Опыт",
-      projects: "Избранные проекты",
       skills: "Навыки",
       education: "Образование",
       languages: "Языки",
@@ -544,7 +423,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       "OpenAI API",
       "remote",
       "EU",
-      "Польша",
+      "Армения",
       "English C1",
       "найм",
       "ATS",

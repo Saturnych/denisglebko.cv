@@ -37,13 +37,12 @@ const jsonLd = {
   url: "https://denisglebko.cv",
   image: "https://denisglebko.cv/avatar.jpg",
   email: cv.contacts.email,
-  telephone: cv.contacts.phone,
   sameAs: [cv.contacts.github, cv.contacts.linkedin, cv.contacts.telegram, "https://saturnych.ru"],
   knowsAbout: cv.aiKeywords,
   knowsLanguage: ["ru", "en", "fr"],
   address: {
     "@type": "PostalAddress",
-    addressCountry: "PL",
+    addressCountry: "AM",
   },
 };
 ---
@@ -73,7 +72,6 @@ const jsonLd = {
       <a href={cv.contacts.telegram} rel="noopener noreferrer">Telegram</a>
       <a href={cv.contacts.github} rel="noopener noreferrer">GitHub</a>
       <a href={cv.contacts.linkedin} rel="noopener noreferrer">LinkedIn</a>
-      <a href={`tel:${cv.contacts.phone}`}>{cv.contacts.phone}</a>
     </div>
   </div>
 
@@ -98,31 +96,6 @@ const jsonLd = {
           <ul>
             {job.bullets.map((b) => (
               <li>{b}</li>
-            ))}
-          </ul>
-        </article>
-      ))
-    }
-  </section>
-
-  <section aria-labelledby="proj-heading">
-    <h2 id="proj-heading">{cv.ui.projects}</h2>
-    {
-      cv.projects.map((p) => (
-        <article class="project">
-          <div class="project-head">
-            <strong>
-              <a href={p.url} rel="noopener noreferrer">
-                {p.name}
-              </a>
-            </strong>
-          </div>
-          <p class="summary" style="margin:0;color:var(--muted)">
-            {p.description}
-          </p>
-          <ul class="stack">
-            {p.stack.map((s) => (
-              <li>{s}</li>
             ))}
           </ul>
         </article>
