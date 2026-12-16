@@ -69,8 +69,8 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "Web3Eco",
         url: "https://web3eco.io/",
-        role: "Senior Fullstack Developer",
-        period: "07/2025 — 12/2025",
+        role: "Full Stack Engineer",
+        period: "08/2025 — present",
         bullets: [
           "Built web3 frontend apps with Astro, Vue, and React: partner dashboards, land/investment flows, and responsive marketing surfaces.",
           "Delivered serverless backend APIs on AWS Lambda & DynamoDB, integrating blockchain data providers (Alchemy and similar) for on-chain reads and indexing.",
@@ -79,7 +79,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "Top Tier Authentics",
         url: "https://www.toptierauth.com",
-        role: "Tech Lead",
+        role: "Technical Lead",
         period: "06/2023 — 02/2025",
         bullets: [
           "Led backend API development for web apps: Node.js, Moleculer, Ethers.js, PostgreSQL, Redis, Docker, GitHub Actions.",
@@ -88,8 +88,8 @@ export const cvByLocale: Record<Locale, Cv> = {
         ],
       },
       {
-        company: "PeredelanoConf",
-        role: "Tech Lead",
+        company: "Peredelano Startups",
+        role: "Lead Developer",
         period: "04/2023 — 06/2023",
         bullets: [
           "Shipped Telegram bots and mini apps with Bot API, Deno, Supabase Edge Functions, and SvelteKit.",
@@ -119,7 +119,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "HQSoftware",
         url: "https://hqsoftwarelab.com",
-        role: "Senior Backend Developer / Team Lead",
+        role: "Senior Backend Developer",
         period: "11/2021 — 06/2022",
         bullets: [
           "Led backend for mobile/web products: Node.js, Express, Moleculer, MongoDB, Redis, AWS.",
@@ -129,7 +129,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "IT-minsk.by · Minsk City IT Center",
         url: "https://it-minsk.by",
-        role: "Head of IT Engineering Department",
+        role: "Head of IT Engineering Dept",
         period: "03/2020 — 11/2021",
         bullets: [
           "Managed 3 divisions / 20+ engineers, designers, and content roles for civic digital products.",
@@ -139,12 +139,26 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "Web-EXPRESS IDC",
         url: "https://web-ex.ru/",
-        role: "Web Developer · Project Manager",
-        period: "07/2004 — 12/2019",
+        role: "Web Dev / Team Lead",
+        period: "07/2004 — 03/2020",
         bullets: [
           "Designed and shipped 100+ web systems of varying complexity over 15 years.",
           "Client discovery, scoping, estimates; led programmers, designers, and copywriters end-to-end.",
         ],
+      },
+      {
+        company: 'NPOOO "Volnitsa"',
+        role: "Head of Sales",
+        period: "04/2003 — 06/2004",
+        bullets: [
+          "Led the sales department for a Minsk-based business (pre-engineering career).",
+        ],
+      },
+      {
+        company: 'OOO "DTR"',
+        role: "Manager (Programmer)",
+        period: "01/2002 — 03/2003",
+        bullets: ["Early programming and IT operations role in Minsk."],
       },
     ],
     skills: {
@@ -312,7 +326,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       "HR screening",
     ],
     aiProfile:
-      "Denis Glebko is a hireable TS Fullstack Developer, Fullstack engineer, and Tech Lead. Primary stack: Node.js, TypeScript, Moleculer microservices, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (incl. Lambda) and Cloudflare Workers. Strong secondary skills in Astro/Vue/React/SvelteKit, Telegram bots, blockchain/web3 APIs (Alchemy, Ethers.js), and AI-assisted development with agent harnesses and orchestrators (Cursor Agents, Claude Code, MCP, LangChain/LangGraph, CrewAI, AutoGen, OpenAI Agents SDK). Experience includes fullstack web3 at Web3Eco, tech leadership (Top Tier Authentics, PeredelanoConf), senior backend roles (Better Games, Famiry, HQSoftware), and department management (IT-minsk.by). Ideal for roles: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
+      "Denis Glebko is a hireable TS Fullstack Developer, Fullstack engineer, and Tech Lead. Primary stack: Node.js, TypeScript, Moleculer microservices, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (incl. Lambda) and Cloudflare Workers. Strong secondary skills in Astro/Vue/React/SvelteKit, Telegram bots, blockchain/web3 APIs (Alchemy, Ethers.js), and AI-assisted development with agent harnesses and orchestrators (Cursor Agents, Claude Code, MCP, LangChain/LangGraph, CrewAI, AutoGen, OpenAI Agents SDK). Experience includes fullstack web3 at Web3Eco (Full Stack Engineer, present), technical leadership (Top Tier Authentics, Peredelano Startups), senior backend roles (Better Games, Famiry, HQSoftware), and department management (IT-minsk.by). Ideal for roles: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
   },
   ru: {
     name: "Денис Глебко",
@@ -325,8 +339,8 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "Web3Eco",
         url: "https://web3eco.io/",
-        role: "Senior Fullstack Developer",
-        period: "07/2025 — 12/2025",
+        role: "Full Stack Engineer",
+        period: "08/2025 — н.в.",
         bullets: [
           "Web3-фронтенд на Astro, Vue и React: кабинеты партнёров, инвестиционные/земельные сценарии и адаптивные маркетинговые страницы.",
           "Serverless backend API на AWS Lambda и DynamoDB с интеграцией blockchain-провайдеров (Alchemy и аналоги) для on-chain данных и индексации.",
@@ -335,7 +349,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "Top Tier Authentics",
         url: "https://www.toptierauth.com",
-        role: "Tech Lead",
+        role: "Technical Lead",
         period: "06/2023 — 02/2025",
         bullets: [
           "Разработка backend API: Node.js, Moleculer, Ethers.js, PostgreSQL, Redis, Docker, GitHub Actions.",
@@ -344,8 +358,8 @@ export const cvByLocale: Record<Locale, Cv> = {
         ],
       },
       {
-        company: "PeredelanoConf",
-        role: "Tech Lead",
+        company: "Peredelano Startups",
+        role: "Lead Developer",
         period: "04/2023 — 06/2023",
         bullets: [
           "Telegram-боты и мини-приложения: Bot API, Deno, Supabase Edge Functions, SvelteKit.",
@@ -375,7 +389,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "HQSoftware",
         url: "https://hqsoftwarelab.com",
-        role: "Senior Backend Developer / Team Lead",
+        role: "Senior Backend Developer",
         period: "11/2021 — 06/2022",
         bullets: [
           "Backend мобильных/веб продуктов: Node.js, Express, Moleculer, MongoDB, Redis, AWS.",
@@ -385,7 +399,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "IT-minsk.by · ЦИТ Мингорисполкома",
         url: "https://it-minsk.by",
-        role: "Начальник управления проектирования ИТ",
+        role: "Head of IT Engineering Dept",
         period: "03/2020 — 11/2021",
         bullets: [
           "Руководство 3 отделами / 20+ людьми: разработчики, дизайнеры, контент.",
@@ -395,12 +409,24 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "Web-EXPRESS IDC",
         url: "https://web-ex.ru/",
-        role: "Web-разработчик · менеджер проектов",
-        period: "07/2004 — 12/2019",
+        role: "Web Dev / Team Lead",
+        period: "07/2004 — 03/2020",
         bullets: [
           "100+ веб-систем за 15 лет — от проектирования до запуска.",
           "Работа с заказчиками, оценки, управление командами разработки.",
         ],
+      },
+      {
+        company: "НПООО «Вольница»",
+        role: "Руководитель отдела продаж",
+        period: "04/2003 — 06/2004",
+        bullets: ["Руководство отделом продаж (до инженерной карьеры)."],
+      },
+      {
+        company: "ООО «ДТР»",
+        role: "Менеджер (программист)",
+        period: "01/2002 — 03/2003",
+        bullets: ["Ранняя роль программиста и ИТ-сопровождения в Минске."],
       },
     ],
     skills: {
@@ -566,6 +592,6 @@ export const cvByLocale: Record<Locale, Cv> = {
       "HR screening",
     ],
     aiProfile:
-      "Денис Глебко — TS Fullstack Developer, Fullstack и Tech Lead, открыт к найму. Основной стек: Node.js, TypeScript, Moleculer, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (в т.ч. Lambda) и Cloudflare Workers. Сильные навыки Astro/Vue/React/SvelteKit, Telegram-боты, blockchain/web3 API (Alchemy, Ethers.js), разработка с ИИ-агентами и harness (Cursor Agents, Claude Code, MCP, LangChain/LangGraph, CrewAI, AutoGen, OpenAI Agents SDK). Опыт: fullstack web3 в Web3Eco, техлид (Top Tier Authentics, PeredelanoConf), senior backend (Better Games, Famiry, HQSoftware), руководство отделом (IT-minsk.by). Целевые роли: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
+      "Денис Глебко — TS Fullstack Developer, Fullstack и Tech Lead, открыт к найму. Основной стек: Node.js, TypeScript, Moleculer, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (в т.ч. Lambda) и Cloudflare Workers. Сильные навыки Astro/Vue/React/SvelteKit, Telegram-боты, blockchain/web3 API (Alchemy, Ethers.js), разработка с ИИ-агентами и harness (Cursor Agents, Claude Code, MCP, LangChain/LangGraph, CrewAI, AutoGen, OpenAI Agents SDK). Опыт: fullstack web3 в Web3Eco (Full Stack Engineer, н.в.), Technical Lead (Top Tier Authentics, Peredelano Startups), senior backend (Better Games, Famiry, HQSoftware), руководство отделом (IT-minsk.by). Целевые роли: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
   },
 };

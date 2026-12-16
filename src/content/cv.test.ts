@@ -80,7 +80,29 @@ describe("cv content", () => {
     const en = cvByLocale.en.experience;
     const ru = cvByLocale.ru.experience;
     expect(ru.length).toBe(en.length);
-    expect(ru.map((e) => e.period)).toEqual(en.map((e) => e.period));
+    expect(ru.map((e) => e.period.replace("н.в.", "present"))).toEqual(
+      en.map((e) => e.period),
+    );
     expect(ru.map((e) => e.url)).toEqual(en.map((e) => e.url));
+  });
+
+  it("matches LinkedIn experience titles and current Web3Eco tenure", () => {
+    const en = cvByLocale.en.experience;
+    expect(en[0]).toMatchObject({
+      company: "Web3Eco",
+      role: "Full Stack Engineer",
+      period: "08/2025 — present",
+    });
+    expect(en[1].role).toBe("Technical Lead");
+    expect(en[2]).toMatchObject({
+      company: "Peredelano Startups",
+      role: "Lead Developer",
+    });
+    expect(en[5].role).toBe("Senior Backend Developer");
+    expect(en[7]).toMatchObject({
+      company: "Web-EXPRESS IDC",
+      role: "Web Dev / Team Lead",
+      period: "07/2004 — 03/2020",
+    });
   });
 });
