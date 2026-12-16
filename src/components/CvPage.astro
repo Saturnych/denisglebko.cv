@@ -71,10 +71,18 @@ const jsonLd = {
     <div class="meta">
       <span>{cv.location}</span>
       <a href={`mailto:${cv.contacts.email}`}>{cv.contacts.email}</a>
-      <a href={cv.contacts.github} rel="noopener noreferrer">
+      <a
+        href={cv.contacts.github}
+        target="_blank"
+        rel="nofollow noopener noreferrer"
+      >
         GitHub
       </a>
-      <a href={cv.contacts.linkedin} rel="noopener noreferrer">
+      <a
+        href={cv.contacts.linkedin}
+        target="_blank"
+        rel="nofollow noopener noreferrer"
+      >
         LinkedIn
       </a>
     </div>
@@ -87,7 +95,11 @@ const jsonLd = {
         <div class="job-head">
           <strong>
             {job.url ? (
-              <a href={job.url} rel="noopener noreferrer">
+              <a
+                href={job.url}
+                target="_blank"
+                rel="nofollow noopener noreferrer"
+              >
                 {job.company}
               </a>
             ) : (
