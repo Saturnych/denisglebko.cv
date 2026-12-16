@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import type { Locale } from "../content/cv";
 import { cvByLocale } from "../content/cv";
+import themeBoot from "../scripts/theme-boot.ts?raw";
 
 interface Props {
   locale: Locale;
@@ -53,16 +54,7 @@ const alternateRu = "https://denisglebko.cv/ru";
       href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500&family=Manrope:wght@400;500;600;700&family=Syne:wght@600;700;800&display=swap"
       rel="stylesheet"
     />
-    <script is:inline>
-      (function () {
-        try {
-          var t = localStorage.getItem("theme");
-          if (t === "light" || t === "dark") {
-            document.documentElement.setAttribute("data-theme", t);
-          }
-        } catch (e) {}
-      })();
-    </script>
+    <script is:inline set:html={themeBoot} />
   </head>
   <body>
     <slot />

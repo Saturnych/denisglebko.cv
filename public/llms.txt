@@ -25,7 +25,7 @@ Best-fit titles:
 - Full-stack JS Lead (SvelteKit / Astro + Node)
 - Platform / API Engineer (microservices)
 
-Primary stack: Node.js, TypeScript, Moleculer, PostgreSQL, MongoDB, Redis, Docker, AWS, Cloudflare Workers, Telegram Bot API, SvelteKit, Astro.
+Primary stack: Node.js, TypeScript, Moleculer, PostgreSQL, MongoDB, Redis, DynamoDB, Docker, AWS (Lambda), Cloudflare Workers, Telegram Bot API, SvelteKit, Astro, Vue, React, Alchemy / web3.
 
 ## Pages
 

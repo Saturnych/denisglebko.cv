@@ -13,48 +13,59 @@ interface Props {
 const { locale, labels } = Astro.props;
 ---
 
-<div class="controls" role="group" aria-label={labels.switchLang}>
-  <a class="chip" href="/" aria-current={locale === "en" ? "true" : undefined}>EN</a>
-  <a class="chip" href="/ru" aria-current={locale === "ru" ? "true" : undefined}>RU</a>
+<div class="controls">
+  <nav class="lang-switch" aria-label={labels.switchLang}>
+    <a
+      class="lang-link"
+      href="/"
+      hreflang="en"
+      aria-current={locale === "en" ? "page" : undefined}
+    >
+      EN
+    </a>
+    <a
+      class="lang-link"
+      href="/ru"
+      hreflang="ru"
+      aria-current={locale === "ru" ? "page" : undefined}
+    >
+      RU
+    </a>
+  </nav>
+
   <button
     type="button"
-    class="chip"
+    class="theme-toggle"
     data-theme-toggle
     data-label-light={labels.themeLight}
     data-label-dark={labels.themeDark}
+    aria-label={labels.themeLight}
   >
-    {labels.themeLight}
+    <span class="theme-icon theme-icon-sun" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+        <circle cx="12" cy="12" r="4.25" stroke="currentColor" stroke-width="1.6"></circle>
+        <path
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          d="M12 2.75v2.1M12 19.15v2.1M2.75 12h2.1M19.15 12h2.1M5.05 5.05l1.5 1.5M17.45 17.45l1.5 1.5M5.05 18.95l1.5-1.5M17.45 6.55l1.5-1.5"
+        ></path>
+      </svg>
+    </span>
+    <span class="theme-icon theme-icon-moon" aria-hidden="true">
+      <svg viewBox="0 0 24 24" width="18" height="18" fill="none">
+        <path
+          stroke="currentColor"
+          stroke-width="1.6"
+          stroke-linecap="round"
+          stroke-linejoin="round"
+          d="M19.2 14.35A7.35 7.35 0 0 1 9.65 4.8 7.7 7.7 0 1 0 19.2 14.35Z"
+        ></path>
+      </svg>
+    </span>
   </button>
 </div>
 
 <script>
-  const root = document.documentElement;
-  const btn = document.querySelector("[data-theme-toggle]");
-
-  function current(): "light" | "dark" {
-    return root.getAttribute("data-theme") === "light" ? "light" : "dark";
-  }
-
-  function sync() {
-    if (!(btn instanceof HTMLButtonElement)) return;
-    const light = btn.dataset.labelLight || "Light";
-    const dark = btn.dataset.labelDark || "Dark";
-    btn.textContent = current() === "dark" ? light : dark;
-    btn.setAttribute("aria-pressed", current() === "light" ? "true" : "false");
-  }
-
-  function setTheme(theme: "light" | "dark") {
-    root.setAttribute("data-theme", theme);
-    try {
-      localStorage.setItem("theme", theme);
-    } catch {
-      /* ignore */
-    }
-    sync();
-  }
-
-  sync();
-  btn?.addEventListener("click", () => {
-    setTheme(current() === "dark" ? "light" : "dark");
-  });
+  import "../scripts/theme";
 </script>
