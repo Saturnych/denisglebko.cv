@@ -15,7 +15,7 @@ npm run preview
 
 ## CI / Deploy
 
-- **CI** (`.github/workflows/ci.yml`) — on PRs and non-`develop` pushes: `npm run check` + `astro build` (no PDF).
+- **CI** (`.github/workflows/ci.yml`) — on PRs and non-`develop` pushes: `tsc` + `astro build` (no PDF).
 - **Deploy** (`.github/workflows/deploy.yml`) — on push to `develop`:
 
 1. `astro build`

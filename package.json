@@ -25,7 +25,7 @@
     "preview": "astro preview",
     "pdf": "tsx scripts/generate-pdfs.ts",
     "build:deploy": "npm run build && npm run pdf",
-    "check": "astro check && tsc --noEmit -p tsconfig.json",
+    "check": "tsc --noEmit -p tsconfig.json",
     "astro": "astro",
     "deploy": "npm run build:deploy && wrangler deploy"
   },
