@@ -91,7 +91,7 @@ describe("cv content", () => {
     expect(en[0]).toMatchObject({
       company: "Web3Eco",
       role: "Fullstack Engineer",
-      period: "08/2025 — present",
+      period: "08/2025 — 12/2025",
     });
     expect(en[1].role).toBe("Technical Lead");
     expect(en[2]).toMatchObject({
