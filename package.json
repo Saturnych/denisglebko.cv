@@ -31,7 +31,9 @@
     "format:check": "prettier --check .",
     "test": "vitest run",
     "test:watch": "vitest",
+    "test:lighthouse": "lhci autorun",
     "check": "npm run format:check && npm run lint && npm run test && npm run build",
+    "check:perf": "npm run build && npm run test:lighthouse",
     "astro": "astro",
     "deploy": "npm run build:deploy && wrangler deploy"
   },
@@ -41,6 +43,7 @@
   "devDependencies": {
     "@cloudflare/workers-types": "^5.20261214.1",
     "@eslint/js": "^10.0.1",
+    "@lhci/cli": "^0.17.0",
     "@types/node": "^26.6.11",
     "eslint": "^10.17.0",
     "eslint-config-prettier": "^10.2.0",

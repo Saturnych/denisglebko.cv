@@ -12,16 +12,19 @@ npm run lint         # eslint
 npm run format:check # prettier
 npm run test         # vitest
 npm run check        # format + lint + test + build
+npm run check:perf   # build + Lighthouse CI (PageSpeed-like budgets)
 npm run build
 npm run pdf          # writes public/Denis_Glebko_CV_{EN,RU}.pdf and copies into dist/
 npm run preview
 ```
 
+Lighthouse CI (`lighthouserc.json`) audits `/`, `/en/`, and `/ru/` after a production build. It fails the job if Performance/A11y/Best Practices/SEO drop below 0.9, if render-blocking resources reappear, or if LCP/FCP/CLS exceed the budgets (same class of checks as Chrome Lighthouse / PageSpeed Insights).
+
 ## CI / Deploy
 
 Workflows follow the same layout as [kurjerzy](https://github.com/Saturnych/kurjerzy):
 
-- **CI & tests** (`.github/workflows/ci-tests.yml`) — on pull requests: format + lint + test + `astro build` (no PDF).
+- **CI & tests** (`.github/workflows/ci-tests.yml`) — on pull requests: format + lint + test + `astro build` + Lighthouse CI (no PDF).
 - **Deploy Cloudflare Worker** (`.github/workflows/deploy-worker.yml`) — on push to `develop`:
 
 1. `astro build`
