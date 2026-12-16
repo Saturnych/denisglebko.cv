@@ -90,7 +90,7 @@ describe("cv content", () => {
     const en = cvByLocale.en.experience;
     expect(en[0]).toMatchObject({
       company: "Web3Eco",
-      role: "Full Stack Engineer",
+      role: "Fullstack Engineer",
       period: "08/2025 — present",
     });
     expect(en[1].role).toBe("Technical Lead");
