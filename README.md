@@ -13,9 +13,10 @@ npm run pdf          # writes public/Denis_Glebko_CV_{EN,RU}.pdf and copies into
 npm run preview
 ```
 
-## Deploy
+## CI / Deploy
 
-Production deploy is owned by **GitHub Actions** (`.github/workflows/deploy.yml`):
+- **CI** (`.github/workflows/ci.yml`) — on PRs and non-`develop` pushes: `npm run check` + `astro build` (no PDF).
+- **Deploy** (`.github/workflows/deploy.yml`) — on push to `develop`:
 
 1. `astro build`
 2. Playwright PDF generation into `public/` (copied into `dist/`)
