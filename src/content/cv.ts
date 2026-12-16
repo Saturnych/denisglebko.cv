@@ -190,9 +190,9 @@ export const cvByLocale: Record<Locale, Cv> = {
         "Bitbucket Pipelines",
       ],
       other: [
+        "AI assistants & orchestrators",
         "Telegram Bot API",
         "OpenAI API",
-        "AI assistants & orchestrators",
         "Ethers.js / NFT",
         "Alchemy",
         "Playwright / Puppeteer",
@@ -410,9 +410,9 @@ export const cvByLocale: Record<Locale, Cv> = {
         "Bitbucket Pipelines",
       ],
       other: [
+        "ИИ-ассистенты и оркестраторы",
         "Telegram Bot API",
         "OpenAI API",
-        "ИИ-ассистенты и оркестраторы",
         "Ethers.js / NFT",
         "Alchemy",
         "Playwright / Puppeteer",
