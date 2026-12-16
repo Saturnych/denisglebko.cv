@@ -98,7 +98,7 @@ describe("cv content", () => {
       company: "Peredelano Startups",
       role: "Lead Developer",
     });
-    expect(en[5].role).toBe("Senior Backend Developer");
+    expect(en[5].role).toBe("Senior Backend Developer / Team Lead");
     expect(en[7]).toMatchObject({
       company: "Web-EXPRESS IDC",
       role: "Web Dev / Team Lead",

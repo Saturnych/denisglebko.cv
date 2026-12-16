@@ -119,7 +119,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "HQSoftware",
         url: "https://hqsoftwarelab.com",
-        role: "Senior Backend Developer",
+        role: "Senior Backend Developer / Team Lead",
         period: "11/2021 — 06/2022",
         bullets: [
           "Led backend for mobile/web products: Node.js, Express, Moleculer, MongoDB, Redis, AWS.",
@@ -389,7 +389,7 @@ export const cvByLocale: Record<Locale, Cv> = {
       {
         company: "HQSoftware",
         url: "https://hqsoftwarelab.com",
-        role: "Senior Backend Developer",
+        role: "Senior Backend Developer / Team Lead",
         period: "11/2021 — 06/2022",
         bullets: [
           "Backend мобильных/веб продуктов: Node.js, Express, Moleculer, MongoDB, Redis, AWS.",
