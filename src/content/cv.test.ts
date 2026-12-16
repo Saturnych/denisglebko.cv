@@ -35,9 +35,29 @@ describe("cv content", () => {
     },
   );
 
-  it("lists AI assistants first in Other skills", () => {
-    expect(cvByLocale.en.skills.other[0]).toBe("AI assistants & orchestrators");
-    expect(cvByLocale.ru.skills.other[0]).toBe("ИИ-ассистенты и оркестраторы");
+  it("lists AI assistants first in the AI skills block", () => {
+    expect(cvByLocale.en.skills.ai[0]).toBe("AI assistants & orchestrators");
+    expect(cvByLocale.ru.skills.ai[0]).toBe("ИИ-ассистенты и оркестраторы");
+    expect(cvByLocale.en.skills.other).not.toContain(
+      "AI assistants & orchestrators",
+    );
+  });
+
+  it("exposes agent-harness keywords for ATS / AI screening", () => {
+    for (const locale of locales) {
+      const keys = cvByLocale[locale].aiKeywords;
+      for (const term of [
+        "agent harness",
+        "MCP",
+        "Cursor Agents",
+        "Claude Code",
+        "LangGraph",
+        "CrewAI",
+        "AutoGen",
+      ]) {
+        expect(keys).toContain(term);
+      }
+    }
   });
 
   it("keeps Web-EXPRESS IDC on https://web-ex.ru/", () => {
