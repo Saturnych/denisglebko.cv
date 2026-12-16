@@ -18,7 +18,6 @@ export type Cv = {
   location: string;
   contacts: {
     email: string;
-    telegram: string;
     github: string;
     linkedin: string;
     website: string;
@@ -51,7 +50,6 @@ export type Cv = {
 
 const contacts = {
   email: "denis.glebko@gmail.com",
-  telegram: "https://t.me/dglebko",
   github: "https://github.com/Saturnych",
   linkedin: "https://www.linkedin.com/in/saturn/",
   website: "https://denisglebko.cv",

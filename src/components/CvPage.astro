@@ -37,7 +37,7 @@ const jsonLd = {
   url: "https://denisglebko.cv",
   image: "https://denisglebko.cv/avatar.jpg",
   email: cv.contacts.email,
-  sameAs: [cv.contacts.github, cv.contacts.linkedin, cv.contacts.telegram, "https://saturnych.ru"],
+  sameAs: [cv.contacts.github, cv.contacts.linkedin, "https://saturnych.ru"],
   knowsAbout: cv.aiKeywords,
   knowsLanguage: ["ru", "en", "fr"],
   address: {
@@ -69,7 +69,6 @@ const jsonLd = {
     <div class="meta">
       <span>{cv.location}</span>
       <a href={`mailto:${cv.contacts.email}`}>{cv.contacts.email}</a>
-      <a href={cv.contacts.telegram} rel="noopener noreferrer">Telegram</a>
       <a href={cv.contacts.github} rel="noopener noreferrer">GitHub</a>
       <a href={cv.contacts.linkedin} rel="noopener noreferrer">LinkedIn</a>
     </div>
