@@ -146,20 +146,6 @@ export const cvByLocale: Record<Locale, Cv> = {
           "Client discovery, scoping, estimates; led programmers, designers, and copywriters end-to-end.",
         ],
       },
-      {
-        company: 'NPOOO "Volnitsa"',
-        role: "Head of Sales",
-        period: "04/2003 — 06/2004",
-        bullets: [
-          "Led the sales department for a Minsk-based business (pre-engineering career).",
-        ],
-      },
-      {
-        company: 'OOO "DTR"',
-        role: "Manager (Programmer)",
-        period: "01/2002 — 03/2003",
-        bullets: ["Early programming and IT operations role in Minsk."],
-      },
     ],
     skills: {
       languages: ["JavaScript", "TypeScript", "SQL", "PHP (legacy)"],
@@ -415,18 +401,6 @@ export const cvByLocale: Record<Locale, Cv> = {
           "100+ веб-систем за 15 лет — от проектирования до запуска.",
           "Работа с заказчиками, оценки, управление командами разработки.",
         ],
-      },
-      {
-        company: "НПООО «Вольница»",
-        role: "Руководитель отдела продаж",
-        period: "04/2003 — 06/2004",
-        bullets: ["Руководство отделом продаж (до инженерной карьеры)."],
-      },
-      {
-        company: "ООО «ДТР»",
-        role: "Менеджер (программист)",
-        period: "01/2002 — 03/2003",
-        bullets: ["Ранняя роль программиста и ИТ-сопровождения в Минске."],
       },
     ],
     skills: {
