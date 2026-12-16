@@ -282,6 +282,10 @@ html[data-theme="light"] .theme-icon-moon {
   color: var(--muted);
 }
 
+.meta-location {
+  flex-basis: 100%;
+}
+
 .meta a {
   text-decoration: none;
   border-bottom: 1px solid var(--line);
