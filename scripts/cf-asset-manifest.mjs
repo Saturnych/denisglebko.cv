@@ -48,7 +48,8 @@ for (const file of files) {
     path: rel,
     hash,
     size: buf.byteLength,
-    contentType: CONTENT_TYPES[extname(file).toLowerCase()] || "application/octet-stream",
+    contentType:
+      CONTENT_TYPES[extname(file).toLowerCase()] || "application/octet-stream",
     file,
   });
 }

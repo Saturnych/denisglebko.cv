@@ -14,7 +14,11 @@ function syncButton(root: HTMLElement, btn: HTMLButtonElement): void {
   btn.dataset.theme = theme;
 }
 
-function setTheme(root: HTMLElement, btn: HTMLButtonElement, theme: Theme): void {
+function setTheme(
+  root: HTMLElement,
+  btn: HTMLButtonElement,
+  theme: Theme,
+): void {
   root.setAttribute("data-theme", theme);
   try {
     localStorage.setItem("theme", theme);

@@ -10,7 +10,6 @@ export type Experience = {
   bullets: string[];
 };
 
-
 export type Cv = {
   name: string;
   title: string;
@@ -56,7 +55,6 @@ const contacts = {
   linkedin: "https://www.linkedin.com/in/saturn/",
   website: "https://denisglebko.cv",
 };
-
 
 export const cvByLocale: Record<Locale, Cv> = {
   en: {
@@ -206,7 +204,8 @@ export const cvByLocale: Record<Locale, Cv> = {
     ],
     education: [
       {
-        school: "Belarusian State University · Institute of Business and Technology Management",
+        school:
+          "Belarusian State University · Institute of Business and Technology Management",
         degree: "Software Developer",
         year: "2002",
       },

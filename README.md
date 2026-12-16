@@ -8,6 +8,10 @@ Multilingual CV site for **Denis Glebko** — Astro, static output, Cloudflare W
 npm install
 npx playwright install chromium
 npm run dev
+npm run lint         # eslint
+npm run format:check # prettier
+npm run test         # vitest
+npm run check        # format + lint + test + build
 npm run build
 npm run pdf          # writes public/Denis_Glebko_CV_{EN,RU}.pdf and copies into dist/
 npm run preview
@@ -15,8 +19,10 @@ npm run preview
 
 ## CI / Deploy
 
-- **CI** (`.github/workflows/ci.yml`) — on PRs and non-`develop` pushes: `tsc` + `astro build` (no PDF).
-- **Deploy** (`.github/workflows/deploy.yml`) — on push to `develop`:
+Workflows follow the same layout as [kurjerzy](https://github.com/Saturnych/kurjerzy):
+
+- **CI & tests** (`.github/workflows/ci-tests.yml`) — on pull requests: format + lint + test + `astro build` (no PDF).
+- **Deploy Cloudflare Worker** (`.github/workflows/deploy-worker.yml`) — on push to `develop`:
 
 1. `astro build`
 2. Playwright PDF generation into `public/` (copied into `dist/`)
@@ -40,11 +46,11 @@ Worker name: `denisglebko-cv` · domain: `denisglebko.cv`
 
 ## Routes
 
-| Path | Locale / asset |
-|------|----------------|
-| `/` | English (default, no redirect) |
-| `/en` | English (same content) |
-| `/ru` | Russian |
-| `/Denis_Glebko_CV_EN.pdf` | English PDF |
-| `/Denis_Glebko_CV_RU.pdf` | Russian PDF |
-| `/llms.txt` | Instructions for AI / ATS agents |
+| Path                      | Locale / asset                   |
+| ------------------------- | -------------------------------- |
+| `/`                       | English (default, no redirect)   |
+| `/en`                     | English (same content)           |
+| `/ru`                     | Russian                          |
+| `/Denis_Glebko_CV_EN.pdf` | English PDF                      |
+| `/Denis_Glebko_CV_RU.pdf` | Russian PDF                      |
+| `/llms.txt`               | Instructions for AI / ATS agents |
