@@ -89,7 +89,6 @@ export const cvByLocale: Record<Locale, Cv> = {
       },
       {
         company: "PeredelanoConf",
-        url: "https://peredelanoconf.com",
         role: "Tech Lead",
         period: "04/2023 — 06/2023",
         bullets: [
@@ -345,7 +344,6 @@ export const cvByLocale: Record<Locale, Cv> = {
       },
       {
         company: "PeredelanoConf",
-        url: "https://peredelanoconf.com",
         role: "Tech Lead",
         period: "04/2023 — 06/2023",
         bullets: [
