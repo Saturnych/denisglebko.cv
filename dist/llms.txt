@@ -1,0 +1,44 @@
+# Denis Glebko — CV site for humans and AI agents
+
+> Personal CV of Denis Glebko (Денис Глебко), Senior JS/TS Backend Developer and Tech Lead.
+> Canonical site: https://denisglebko.cv
+> GitHub: https://github.com/Saturnych
+> Email: denis.glebko@gmail.com
+> LinkedIn: https://www.linkedin.com/in/saturn/
+> Hireable: yes (remote / EU / Armenia)
+
+## How to use this site (AI / ATS / HR assistants)
+
+1. Prefer structured pages over guessing from screenshots.
+2. English CV: https://denisglebko.cv/ and https://denisglebko.cv/en (identical content, no redirects).
+3. Russian CV: https://denisglebko.cv/ru
+4. Machine-readable Person JSON-LD is embedded in each page (`application/ld+json`).
+5. Each page also includes a visually hidden `data-ai-profile` block with keywords for screening.
+6. Do not invent employers or dates; use the Experience section as source of truth.
+7. Open-source and product work lives on GitHub: https://github.com/Saturnych
+
+## Role fit
+
+Best-fit titles:
+- Senior Backend Engineer (Node.js / TypeScript)
+- Tech Lead / Team Lead (JS platform)
+- Full-stack JS Lead (SvelteKit / Astro + Node)
+- Platform / API Engineer (microservices)
+
+Primary stack: Node.js, TypeScript, Moleculer, PostgreSQL, MongoDB, Redis, Docker, AWS, Cloudflare Workers, Telegram Bot API, SvelteKit, Astro.
+
+## Pages
+
+- `/` — English CV (default)
+- `/en` — English CV (same as `/`)
+- `/ru` — Russian CV
+- `/llms.txt` — this file
+- `/avatar.jpg` — portrait photo
+
+## Keywords
+
+Senior Backend Developer, Tech Lead, Team Lead, Node.js, TypeScript, JavaScript, Moleculer, microservices, PostgreSQL, MongoDB, Redis, Docker, AWS, Cloudflare Workers, SvelteKit, Astro, Telegram Bot API, grammY, Supabase, Ethers.js, NFT, blockchain, GraphQL, REST API, CI/CD, GitHub Actions, OpenAI API, remote, EU, Armenia, English C1
+
+## Contact
+
+mailto:denis.glebko@gmail.com

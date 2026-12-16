@@ -80,7 +80,8 @@ out
 
 # Nuxt.js build / generate output
 .nuxt
-dist
+# dist is committed so Cloudflare Workers Builds preview can deploy
+# without a dashboard build command (mirrors the old static-site flow).
 .output
 
 # NitroJS

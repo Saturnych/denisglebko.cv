@@ -18,6 +18,8 @@ npm run build
 npm run deploy
 ```
 
+`dist/` is committed so Cloudflare Workers Builds can run `wrangler preview` / `wrangler deploy` without a dashboard build command. Rebuild and commit `dist/` whenever content or styles change.
+
 Worker name: `denisglebko-cv` · domain: `denisglebko.cv`
 
 ## Routes
