@@ -51,7 +51,7 @@ export type Cv = {
 };
 
 const contacts = {
-  email: "denis.glebko@gmail.com",
+  email: "m@dglebko.cv",
   github: "https://github.com/Saturnych",
   linkedin: "https://www.linkedin.com/in/saturn/",
   website: "https://denisglebko.cv",

@@ -3,7 +3,7 @@
 > Personal CV of Denis Glebko (Денис Глебко), TS Backend Developer and Tech Lead.
 > Canonical site: https://denisglebko.cv
 > GitHub: https://github.com/Saturnych
-> Email: denis.glebko@gmail.com
+> Email: m@dglebko.cv
 > LinkedIn: https://www.linkedin.com/in/saturn/
 > Hireable: yes (remote / EU / Poland)
 
@@ -45,4 +45,4 @@ Senior Backend Developer, Tech Lead, Team Lead, Node.js, TypeScript, JavaScript,
 
 ## Contact
 
-mailto:denis.glebko@gmail.com
+mailto:m@dglebko.cv
