@@ -12,7 +12,7 @@ describe("cv content", () => {
     (locale: Locale) => {
       const cv = cvByLocale[locale];
       expect(cv.name.length).toBeGreaterThan(0);
-      expect(cv.title).toBe("TS Backend Developer · Tech Lead");
+      expect(cv.title).toBe("TS Fullstack Developer · Tech Lead");
       expect(cv.contacts.email).toContain("@");
       expect(cv.contacts.website).toBe("https://denisglebko.cv");
       expect(cv.contacts.github).toMatch(/^https:\/\//);

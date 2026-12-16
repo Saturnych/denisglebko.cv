@@ -60,7 +60,7 @@ const contacts = {
 export const cvByLocale: Record<Locale, Cv> = {
   en: {
     name: "Denis Glebko",
-    title: "TS Backend Developer · Tech Lead",
+    title: "TS Fullstack Developer · Tech Lead",
     summary:
       "Senior JavaScript/TypeScript engineer and tech lead with 20+ years building web systems. Deep backend focus (Node.js, Moleculer, microservices), strong product delivery across Telegram bots, SvelteKit/Astro frontends, blockchain/NFT APIs, and Cloudflare edge. Led teams of 3–20+, owned architecture, CI/CD, and customer-facing delivery in English.",
     location: "Poland · open to remote / EU",
@@ -312,11 +312,11 @@ export const cvByLocale: Record<Locale, Cv> = {
       "HR screening",
     ],
     aiProfile:
-      "Denis Glebko is a hireable TS Backend Developer, Fullstack engineer, and Tech Lead. Primary stack: Node.js, TypeScript, Moleculer microservices, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (incl. Lambda) and Cloudflare Workers. Strong secondary skills in Astro/Vue/React/SvelteKit, Telegram bots, blockchain/web3 APIs (Alchemy, Ethers.js), and AI-assisted development with agent harnesses and orchestrators (Cursor Agents, Claude Code, MCP, LangChain/LangGraph, CrewAI, AutoGen, OpenAI Agents SDK). Experience includes fullstack web3 at Web3Eco, tech leadership (Top Tier Authentics, PeredelanoConf), senior backend roles (Better Games, Famiry, HQSoftware), and department management (IT-minsk.by). Ideal for roles: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
+      "Denis Glebko is a hireable TS Fullstack Developer, Fullstack engineer, and Tech Lead. Primary stack: Node.js, TypeScript, Moleculer microservices, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (incl. Lambda) and Cloudflare Workers. Strong secondary skills in Astro/Vue/React/SvelteKit, Telegram bots, blockchain/web3 APIs (Alchemy, Ethers.js), and AI-assisted development with agent harnesses and orchestrators (Cursor Agents, Claude Code, MCP, LangChain/LangGraph, CrewAI, AutoGen, OpenAI Agents SDK). Experience includes fullstack web3 at Web3Eco, tech leadership (Top Tier Authentics, PeredelanoConf), senior backend roles (Better Games, Famiry, HQSoftware), and department management (IT-minsk.by). Ideal for roles: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
   },
   ru: {
     name: "Денис Глебко",
-    title: "TS Backend Developer · Tech Lead",
+    title: "TS Fullstack Developer · Tech Lead",
     summary:
       "Senior JavaScript/TypeScript разработчик и техлид с 20+ годами опыта в веб-системах. Сильный backend (Node.js, Moleculer, микросервисы), продуктовая поставка Telegram-ботов, SvelteKit/Astro, blockchain/NFT API и Cloudflare edge. Руководил командами 3–20+, отвечал за архитектуру, CI/CD и работу с англоязычными заказчиками.",
     location: "Польша · remote / EU",
@@ -566,6 +566,6 @@ export const cvByLocale: Record<Locale, Cv> = {
       "HR screening",
     ],
     aiProfile:
-      "Денис Глебко — TS Backend Developer, Fullstack и Tech Lead, открыт к найму. Основной стек: Node.js, TypeScript, Moleculer, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (в т.ч. Lambda) и Cloudflare Workers. Сильные навыки Astro/Vue/React/SvelteKit, Telegram-боты, blockchain/web3 API (Alchemy, Ethers.js), разработка с ИИ-агентами и harness (Cursor Agents, Claude Code, MCP, LangChain/LangGraph, CrewAI, AutoGen, OpenAI Agents SDK). Опыт: fullstack web3 в Web3Eco, техлид (Top Tier Authentics, PeredelanoConf), senior backend (Better Games, Famiry, HQSoftware), руководство отделом (IT-minsk.by). Целевые роли: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
+      "Денис Глебко — TS Fullstack Developer, Fullstack и Tech Lead, открыт к найму. Основной стек: Node.js, TypeScript, Moleculer, PostgreSQL/MongoDB/Redis/DynamoDB, Docker, AWS (в т.ч. Lambda) и Cloudflare Workers. Сильные навыки Astro/Vue/React/SvelteKit, Telegram-боты, blockchain/web3 API (Alchemy, Ethers.js), разработка с ИИ-агентами и harness (Cursor Agents, Claude Code, MCP, LangChain/LangGraph, CrewAI, AutoGen, OpenAI Agents SDK). Опыт: fullstack web3 в Web3Eco, техлид (Top Tier Authentics, PeredelanoConf), senior backend (Better Games, Famiry, HQSoftware), руководство отделом (IT-minsk.by). Целевые роли: Senior Backend Engineer, Tech Lead, Full-stack JS Lead, Platform Engineer (Node.js).",
   },
 };
