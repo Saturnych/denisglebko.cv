@@ -63,7 +63,7 @@ export const cvByLocale: Record<Locale, Cv> = {
     title: "TS Fullstack Developer · Tech Lead",
     summary:
       "Senior JavaScript/TypeScript engineer and tech lead with 20+ years building web systems. Deep backend focus (Node.js, Moleculer, microservices), strong product delivery across Telegram bots, SvelteKit/Astro frontends, blockchain/NFT APIs, and Cloudflare edge. Led teams of 3–20+, owned architecture, CI/CD, and customer-facing delivery in English.",
-    location: "Poland · open to remote / EU",
+    location: "Poland · open to remote",
     contacts,
     experience: [
       {
@@ -319,7 +319,7 @@ export const cvByLocale: Record<Locale, Cv> = {
     title: "TS Fullstack Developer · Tech Lead",
     summary:
       "Senior JavaScript/TypeScript разработчик и техлид с 20+ годами опыта в веб-системах. Сильный backend (Node.js, Moleculer, микросервисы), продуктовая поставка Telegram-ботов, SvelteKit/Astro, blockchain/NFT API и Cloudflare edge. Руководил командами 3–20+, отвечал за архитектуру, CI/CD и работу с англоязычными заказчиками.",
-    location: "Польша · remote / EU",
+    location: "Польша · удалённо",
     contacts,
     experience: [
       {
