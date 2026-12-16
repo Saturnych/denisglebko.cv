@@ -191,6 +191,7 @@ export const cvByLocale: Record<Locale, Cv> = {
         "AI assistants & orchestrators",
         "Agent harness (Cursor, Claude Code, Codex)",
         "MCP",
+        "Omarchy",
         "OpenAI API",
       ],
       other: [
@@ -446,6 +447,7 @@ export const cvByLocale: Record<Locale, Cv> = {
         "ИИ-ассистенты и оркестраторы",
         "Agent harness (Cursor, Claude Code, Codex)",
         "MCP",
+        "Omarchy",
         "OpenAI API",
       ],
       other: [
