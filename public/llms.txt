@@ -15,7 +15,7 @@ Prefer structured pages and embedded Person JSON-LD over guessing from screensho
 
 ## Role fit
 
-Best-fit titles: Senior Backend Engineer (Node.js / TypeScript), Tech Lead / Team Lead (JS platform), Full-stack JS Lead (SvelteKit / Astro + Node), Platform / API Engineer (microservices).
+Best-fit titles: Senior Backend Engineer (Node.js / TypeScript), Tech Lead / Team Lead (JS platform), Fullstack JS Lead (SvelteKit / Astro + Node), Platform / API Engineer (microservices).
 
 Primary stack: Node.js, TypeScript, Moleculer, PostgreSQL, MongoDB, Redis, DynamoDB, Docker, AWS (Lambda), Cloudflare Workers, Telegram Bot API, SvelteKit, Astro, Vue, React, Alchemy / web3, AI assistants and agent harnesses.
 
