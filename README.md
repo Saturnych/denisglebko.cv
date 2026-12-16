@@ -21,16 +21,16 @@ Production deploy is owned by **GitHub Actions** (`.github/workflows/deploy.yml`
 2. Playwright PDF generation into `public/` (copied into `dist/`)
 3. `wrangler deploy` of the full `dist/`
 
-Required repository secret:
+Required repository secrets (see `.env.example`):
 
-- `CLOUDFLARE_API_TOKEN` — Workers Edit token for this account
-
-Optional: `CLOUDFLARE_ACCOUNT_ID` (defaults to the denisglebko-cv account).
+- `CLOUDFLARE_API_TOKEN` — Workers Edit token
+- `CLOUDFLARE_ACCOUNT_ID` — Cloudflare account id
 
 Manual / local:
 
 ```bash
-npm run deploy       # build + pdf + wrangler deploy
+cp .env.example .env   # fill Cloudflare credentials
+npm run deploy         # build + pdf + wrangler deploy
 ```
 
 Disable or pause **Cloudflare Workers Builds** auto-deploy for this worker so it does not overwrite a GitHub Actions deploy that includes the PDFs.
