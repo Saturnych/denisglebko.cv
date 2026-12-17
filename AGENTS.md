@@ -93,9 +93,11 @@ Before finishing a change: run `npm run check`. For performance-sensitive UI/CSS
 
 - Unit/content: Vitest — `src/content/cv.test.ts` (locales, contacts, experience alignment, LinkedIn-oriented title checks).
 - Perf budgets: `@lhci/cli` via `lighthouserc.json` on `/`, `/en/`, `/ru/`:
+  - 3 runs per URL, assertions use **median** (reduces CI runner noise)
   - categories performance / a11y / best-practices / seo ≥ 0.9
   - `render-blocking-insight` must pass
   - LCP ≤ 2.5s, FCP ≤ 1.8s, CLS ≤ 0.1
+  - TBT is warn-only (≤ 200ms)
 - PDF script is not part of PR CI; it runs on deploy.
 
 ## CI / deploy
