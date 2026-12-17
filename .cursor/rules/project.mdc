@@ -1,0 +1,14 @@
+---
+description: denisglebko.cv project conventions for coding agents
+alwaysApply: true
+---
+
+# denisglebko.cv
+
+Read and follow root `AGENTS.md` for architecture, commands, content rules, and CI.
+
+- CV copy lives in `src/content/cv.ts` (keep `en` and `ru` aligned).
+- Do not invent employers, dates, or skills.
+- Spell **Fullstack** as one word.
+- Prefer `npm run check` before finishing; use `npm run check:perf` for performance-sensitive front-end changes.
+- Do not reintroduce render-blocking Google Fonts CSS or `opacity: 0` LCP entrance frames.

@@ -6,3 +6,4 @@ package-lock.json
 *.min.js
 public/*.pdf
 *.pdf
+.cursor/rules/*.mdc

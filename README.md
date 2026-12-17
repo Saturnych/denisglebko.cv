@@ -57,3 +57,13 @@ Worker name: `denisglebko-cv` · domain: `denisglebko.cv`
 | `/Denis_Glebko_CV_EN.pdf` | English PDF                      |
 | `/Denis_Glebko_CV_RU.pdf` | Russian PDF                      |
 | `/llms.txt`               | Instructions for AI / ATS agents |
+
+## Agent docs
+
+Coding agents should read **[AGENTS.md](./AGENTS.md)** (shared). Thin wrappers:
+
+- `CLAUDE.md` — Claude Code (`@AGENTS.md`)
+- `.github/copilot-instructions.md` — GitHub Copilot
+- `.cursor/rules/project.mdc` — Cursor always-on rule
+
+Public/site-facing LLM guidance remains in `public/llms.txt`.
