@@ -1,0 +1,19 @@
+---
+/**
+ * Official Yandex.Metrika counter (tag.js).
+ * Counter ID 115189399 — keep in sync with src/scripts/yandex-metrika.ts.
+ */
+import { yandexMetrikaBoot } from "../scripts/yandex-metrika";
+
+const COUNTER_ID = 115189399;
+const WATCH_SRC = `https://mc.yandex.ru/watch/${COUNTER_ID}`;
+---
+
+<!-- Yandex.Metrika counter -->
+<script is:inline set:html={yandexMetrikaBoot} />
+<noscript>
+  <div>
+    <img src={WATCH_SRC} style="position:absolute; left:-9999px;" alt="" />
+  </div>
+</noscript>
+<!-- /Yandex.Metrika counter -->

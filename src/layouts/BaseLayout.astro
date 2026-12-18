@@ -2,6 +2,7 @@
 import "../styles/global.css";
 import type { Locale } from "../content/cv";
 import { cvByLocale } from "../content/cv";
+import YandexMetrika from "../components/YandexMetrika.astro";
 import themeBoot from "../scripts/theme-boot.ts?raw";
 
 interface Props {
@@ -76,5 +77,6 @@ const alternateRu = "https://denisglebko.cv/ru";
   </head>
   <body>
     <slot />
+    <YandexMetrika />
   </body>
 </html>

@@ -22,10 +22,10 @@ Content is **data-driven**: almost all copy lives in `src/content/cv.ts` (EN + R
 src/
   content/cv.ts          # Source of truth for CV copy (en/ru)
   content/cv.test.ts     # Content / alignment tests
-  components/            # CvPage, ThemeLangControls
+  components/            # CvPage, ThemeLangControls, YandexMetrika
   layouts/BaseLayout.astro
   pages/                 # /, /en, /ru, 404
-  scripts/               # theme.ts, theme-boot.ts (FOUC boot inlined)
+  scripts/               # theme.ts, theme-boot.ts, yandex-metrika.ts (inlined)
   styles/global.css      # Design tokens + layout (inlined at build)
 public/                  # Static assets, favicons, avatar, llms.txt, PDFs
 scripts/generate-pdfs.ts # Playwright PDF after build
@@ -84,6 +84,7 @@ Before finishing a change: run `npm run check`. For performance-sensitive UI/CSS
 
 - Tokens and layout in `src/styles/global.css` (dark/light via `html[data-theme]`).
 - Theme FOUC boot is inlined from `src/scripts/theme-boot.ts?raw` in `BaseLayout`.
+- Yandex.Metrika: `src/components/YandexMetrika.astro` + snippet string in `src/scripts/yandex-metrika.ts` (counter `115189399`), included at the end of `<body>` via `BaseLayout`. The script self-gates to `denisglebko.cv` / `www.denisglebko.cv` so localhost and Lighthouse CI are not polluted by Metrika third-party cookies. Keep the official tag.js init options unless the cabinet settings change.
 - Google Fonts load **non-blocking** (`preload` + `media="print"` / `onload`); do not reintroduce a render-blocking fonts stylesheet.
 - Entrance `@keyframes rise` must start at `opacity: 0.001` (not `0`) so Lighthouse can detect LCP.
 - Prefer small CSS; site CSS is inlined on purpose — avoid large new CSS chunks that force external stylesheets.
