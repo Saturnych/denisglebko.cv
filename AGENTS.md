@@ -1,6 +1,6 @@
 # AGENTS.md — denisglebko.cv
 
-Instructions for coding agents working in this repository. Humans: see [README.md](./README.md). Public site guidance for external LLMs/ATS: [public/llms.txt](./public/llms.txt).
+Instructions for coding agents working in this repository. Humans: see [README.md](./README.md) and the [docs/](./docs/README.md) set. Public site guidance for external LLMs/ATS: [public/llms.txt](./public/llms.txt).
 
 ## Project overview
 
@@ -32,6 +32,7 @@ scripts/generate-pdfs.ts # Playwright PDF after build
 worker.ts                # Thin ASSETS passthrough for Wrangler
 wrangler.jsonc           # Cloudflare Worker + static assets
 lighthouserc.json        # Lighthouse CI budgets
+docs/                    # Human project docs (architecture, deploy, …)
 ```
 
 ## Routes
@@ -123,5 +124,6 @@ Before finishing a change: run `npm run check`. For performance-sensitive UI/CSS
 | [.github/copilot-instructions.md](./.github/copilot-instructions.md) | GitHub Copilot / coding agent                   |
 | [.cursor/rules/project.mdc](./.cursor/rules/project.mdc)             | Cursor always-on project rule                   |
 | [public/llms.txt](./public/llms.txt)                                 | Instructions for _external_ site crawlers / ATS |
+| [docs/](./docs/README.md)                                            | Human project documentation index               |
 
 Astro reference docs: https://docs.astro.build
