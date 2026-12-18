@@ -58,6 +58,10 @@ Worker name: `denisglebko-cv` · domain: `denisglebko.cv`
 | `/Denis_Glebko_CV_RU.pdf` | Russian PDF                      |
 | `/llms.txt`               | Instructions for AI / ATS agents |
 
+## Docs
+
+Project documentation (architecture, content, deploy, performance, analytics, PDFs): **[docs/](./docs/README.md)**.
+
 ## Agent docs
 
 Coding agents should read **[AGENTS.md](./AGENTS.md)** (shared). Thin wrappers:
